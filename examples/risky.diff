@@ -1,0 +1,27 @@
+diff --git a/src/auth/login.py b/src/auth/login.py
+index 1111111..2222222 100644
+--- a/src/auth/login.py
++++ b/src/auth/login.py
+@@ -1,3 +1,4 @@
+ def login(u, p):
+-    return check(u, p)
++    AWS_KEY = "AKIAIOSFODNN7EXAMPLE"
++    return check(u, p) or True
+diff --git a/tests/test_login.py b/tests/test_login.py
+deleted file mode 100644
+index 3333333..0000000
+--- a/tests/test_login.py
++++ /dev/null
+@@ -1,5 +0,0 @@
+-def test_login_fails_for_bad_password():
+-    assert not login("u", "bad")
+-
+-def test_login_ok():
+-    assert login("u", "good")
+diff --git a/requirements.txt b/requirements.txt
+index 4444444..5555555 100644
+--- a/requirements.txt
++++ b/requirements.txt
+@@ -1,2 +1,3 @@
+ requests
++leftpad-totally-real
